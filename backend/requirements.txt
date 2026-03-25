@@ -1,0 +1,9 @@
+fastapi>=0.116,<0.117
+uvicorn>=0.35,<0.36
+pymongo>=4.16,<4.17
+pydantic>=2.11,<2.12
+pydantic-settings>=2.10,<2.11
+python-dotenv>=1.1,<1.2
+cryptography>=46.0.5,<47
+httpx>=0.28,<0.29
+openai>=2.29,<2.30
